@@ -11,7 +11,6 @@ export const metadata: Metadata = {
   title: "Yemeni Scabbard - Authentic Heritage Products",
   description:
     "Discover authentic Yemeni heritage through our curated collection of traditional incense, clothing, and handcrafted treasures.",
-    generator: 'v0.dev'
 }
 
 export default function RootLayout({
